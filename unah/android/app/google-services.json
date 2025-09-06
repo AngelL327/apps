@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "498566838686",
+    "project_id": "unahclass",
+    "storage_bucket": "unahclass.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498566838686:android:8b179f7823aaba3dc97e8f",
+        "android_client_info": {
+          "package_name": "com.example.unahclass"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "498566838686-51g4gpualm7e572sk1ics7ft4vu22bkv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.unahclass",
+            "certificate_hash": "404aa2c87f356ebbc80971dcf37e62677db0949b"
+          }
+        },
+        {
+          "client_id": "498566838686-vu333r1allcu5j6s1pkjqc31jtldhejj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAVUF5BcV2OXX71HtPeTExWVvvVLK0zcL4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "498566838686-vu333r1allcu5j6s1pkjqc31jtldhejj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

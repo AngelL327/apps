@@ -1,0 +1,11 @@
+[build]
+  # como ya compilas localmente, no necesitamos build command en Netlify
+  publish = "build/web"
+  command = ""
+
+# 🔹 Manejo de rutas para Flutter Web (SPA)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
